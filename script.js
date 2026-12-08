@@ -1,7 +1,7 @@
 const I18N = {
     en: {
         skip: "Skip to main content",
-        logoAria: "Yi-Ho Chang, back to top",
+        logoAria: "Yi-Ho (Isaac) Chang, back to top",
         navAria: "Primary",
         navNow: "Now",
         navHome: "Home",
@@ -18,7 +18,7 @@ const I18N = {
         closeMenu: "Close navigation menu",
         heroEyebrow: "AI Engineer",
         heroStatus: "ML · LLM · Computer Vision",
-        heroName: "Yi-Ho Chang",
+        heroName: "Yi-Ho (Isaac) Chang",
         tagline: "I develop and deploy machine learning systems for operational environments, including real-time computer vision, large language models, and containerized applications on edge devices.",
         valueProp: "MEng, Computer Science (AI minor), Oregon State University. AI Engineer at E-Ranyx, responsible for production AI architecture and for taking models from research through deployment.",
         ctaProjects: "View Projects",
@@ -29,7 +29,7 @@ const I18N = {
         aboutP1: "I am an AI engineer and a Master of Engineering student in Computer Science at Oregon State University. My work focuses on machine learning, computer vision, large language models, and systems that must operate outside laboratory conditions, including remote and edge deployments.",
         aboutP2: "As AI Engineer at E-Ranyx, I am responsible for how AI is implemented in the company’s platforms and for guiding work from research through production. My primary expertise is at the intersection of models and product systems: real-time vision (CNN, YOLO), generative and LLM pipelines including RAG, and the surrounding containerized software.",
         aboutP3: "I emphasize architectures that can be documented, interfaces that expose rather than conceal complexity, and results that can be measured—including 93% weed-detection accuracy, a 90% improvement in LLM response accuracy, and an 80% reduction in client processing time. I seek roles in which I own features from initial investigation through production release.",
-        portraitAlt: "Portrait of Yi-Ho Chang",
+        portraitAlt: "Portrait of Yi-Ho (Isaac) Chang",
         skillsAria: "Core technical competencies",
         skillsTitle: "Core competencies",
         skillsLang: "Languages",
@@ -91,8 +91,8 @@ const I18N = {
         contactEyebrow: "Contact",
         contactTitle: "Contact",
         contactLede: "Please write with inquiries regarding positions, collaboration, or technical discussion. Correspondence is reviewed directly.",
-        emailAria: "Email Yi-Ho Chang",
-        linkedinAria: "Yi-Ho Chang on LinkedIn",
+        emailAria: "Email Yi-Ho (Isaac) Chang",
+        linkedinAria: "Yi-Ho (Isaac) Chang on LinkedIn",
         githubAria: "YHOneBox on GitHub",
         labelEmail: "Email",
         labelEmailField: "Email",
@@ -115,7 +115,7 @@ const I18N = {
     },
     zh: {
         skip: "跳到主要內容",
-        logoAria: "張翊禾，回到頂端",
+        logoAria: "張翊禾 (Isaac)，回到頂端",
         navAria: "主要導覽",
         navNow: "目前",
         navHome: "首頁",
@@ -132,7 +132,7 @@ const I18N = {
         closeMenu: "關閉選單",
         heroEyebrow: "AI 工程師",
         heroStatus: "機器學習 · LLM · 電腦視覺",
-        heroName: "張翊禾",
+        heroName: "張翊禾 (Isaac)",
         tagline: "我開發並部署可於實際環境運作的機器學習系統，涵蓋即時電腦視覺、大型語言模型，以及邊緣裝置上的容器化應用。",
         valueProp: "Oregon State University 電腦科學碩士（AI 輔系）。現任 E-Ranyx AI 工程師，負責生產環境之 AI 架構，並主導模型自研究至部署之全程。",
         ctaProjects: "查看專案",
@@ -143,7 +143,7 @@ const I18N = {
         aboutP1: "我是 AI 工程師，亦為 Oregon State University 電腦科學碩士生。研究與實務重點為機器學習、電腦視覺、大型語言模型，以及必須在實驗室之外運作的系統，包含遠端與邊緣部署。",
         aboutP2: "於 E-Ranyx 擔任 AI 工程師，負責公司平台之 AI 實作，並主導自研究至上線之流程。專長位於模型與產品系統之交會：即時視覺（CNN、YOLO）、生成式與 LLM 管線（含 RAG），以及外圍之容器化軟體。",
         aboutP3: "我重視可被文件化的架構、不隱匿複雜度的介面，以及可量化的成果——雜草偵測準確率 93%、LLM 回覆準確率提升 90%、客戶處理時間減少 80%。尋求能自前期評估至上線全程負責功能的職位。",
-        portraitAlt: "張翊禾的肖像",
+        portraitAlt: "張翊禾 (Isaac) 的肖像",
         skillsAria: "核心技術能力",
         skillsTitle: "核心能力",
         skillsLang: "語言",
@@ -205,8 +205,8 @@ const I18N = {
         contactEyebrow: "聯絡",
         contactTitle: "聯絡",
         contactLede: "如有職缺、合作或技術討論，歡迎來信。來件將直接審閱。",
-        emailAria: "寄信給張翊禾",
-        linkedinAria: "張翊禾的 LinkedIn",
+        emailAria: "寄信給張翊禾 (Isaac)",
+        linkedinAria: "張翊禾 (Isaac) 的 LinkedIn",
         githubAria: "YHOneBox 的 GitHub",
         labelEmail: "電子郵件",
         labelEmailField: "電子郵件",
@@ -372,13 +372,13 @@ function t(key) {
 function applyI18n() {
     document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
     document.documentElement.setAttribute("data-lang", lang);
-    document.title = lang === "zh" ? "張翊禾 — AI 工程師" : "Yi-Ho Chang — AI Engineer";
+    document.title = lang === "zh" ? "張翊禾 (Isaac) — AI 工程師" : "Yi-Ho (Isaac) Chang — AI Engineer";
 
     const desc = document.querySelector('meta[name="description"]');
     if (desc) {
         desc.setAttribute("content", lang === "zh"
-            ? "張翊禾（YH）— AI 工程師作品集：機器學習、LLM、電腦視覺與邊緣部署。"
-            : "Yi-Ho Chang (YH) — AI engineer: machine learning, LLMs, computer vision, and edge deployment.");
+            ? "張翊禾 (Isaac) — AI 工程師作品集：機器學習、LLM、電腦視覺與邊緣部署。"
+            : "Yi-Ho (Isaac) Chang — AI engineer: machine learning, LLMs, computer vision, and edge deployment.");
     }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -852,7 +852,7 @@ function showMainSections() {
     });
     stopCarousels(document.getElementById("project-page-media"));
     openProjectId = null;
-    document.title = lang === "zh" ? "張翊禾 — AI 工程師" : "Yi-Ho Chang — AI Engineer";
+    document.title = lang === "zh" ? "張翊禾 (Isaac) — AI 工程師" : "Yi-Ho (Isaac) Chang — AI Engineer";
 }
 
 function fillProjectPage(id) {
