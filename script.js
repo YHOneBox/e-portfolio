@@ -104,7 +104,7 @@ const I18N = {
         formSending: "Sending your message…",
         formOpened: "Message sent. I will reply by email.",
         formActivate: "Check Gmail (and spam) for a FormSubmit email, click Activate Form, then send again.",
-        formFailed: "Could not send right now. Email me at onebox663269@gmail.com, or try again.",
+        formFailed: "Could not send right now. Email me at isaac@yihochang.dev, or try again.",
         footer: "Built for the web, hosted on GitHub Pages.",
         ctxProblem: "Context & problem",
         role: "My role & contributions",
@@ -218,7 +218,7 @@ const I18N = {
         formSending: "正在送出訊息…",
         formOpened: "訊息已送出，我會用電子郵件回覆。",
         formActivate: "請到 Gmail（含垃圾郵件）點開 FormSubmit 的啟用信，再送一次。",
-        formFailed: "目前無法送出。請改寄 onebox663269@gmail.com，或稍後再試。",
+        formFailed: "目前無法送出。請改寄 isaac@yihochang.dev，或稍後再試。",
         footer: "為網頁打造，托管於 GitHub Pages。",
         ctxProblem: "脈絡與問題",
         role: "角色與貢獻",
@@ -937,7 +937,7 @@ function setupContactForm() {
     const form = document.getElementById("contact-form");
     const status = document.getElementById("form-status");
     const submitBtn = form?.querySelector("[type='submit']");
-    const inbox = "onebox663269@gmail.com";
+    const inbox = "isaac@yihochang.dev";
 
     const fieldValue = (id) => document.getElementById(id)?.value.trim() || "";
 
