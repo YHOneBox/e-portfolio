@@ -17,29 +17,31 @@ const I18N = {
         openMenu: "Open navigation menu",
         closeMenu: "Close navigation menu",
         heroEyebrow: "AI Engineer",
-        heroStatus: "ML · LLM · Computer Vision",
+        heroStatus: "LLM applications · Evals · RAG",
         heroName: "Yi-Ho (Isaac) Chang",
-        tagline: "I develop and deploy machine learning systems for operational environments, including real-time computer vision, large language models, and containerized applications on edge devices.",
-        valueProp: "MEng, Computer Science (AI minor), Oregon State University, December 2026. Previously AI Engineer at E-Ranyx, responsible for production AI architecture and for taking models from research through deployment.",
+        tagline: "AI engineer building LLM applications and evals (RAG, real-time voice AI, multimodal assistants), using coding agents daily (Cursor, Claude Code).",
+        valueProp: "M.Eng. in CS (AI minor), Oregon State, Dec. 2026.",
+        heroPlace: "Based in Eugene, Oregon. Open to relocation.",
         ctaProjects: "View Projects",
         ctaResume: "Download Resume",
         ctaContact: "Contact Me",
         aboutEyebrow: "About",
         aboutTitle: "Professional profile",
-        aboutP1: "I am an AI engineer and a Master of Engineering graduate in Computer Science from Oregon State University. My work focuses on machine learning, computer vision, large language models, and systems that must operate outside laboratory conditions, including remote and edge deployments.",
-        aboutP2: "As AI Engineer at E-Ranyx from September 2025 to December 2026, I was responsible for how AI was implemented in the company’s platforms and for guiding work from research through production. My primary expertise is at the intersection of models and product systems: real-time vision (CNN, YOLO), generative and LLM pipelines including RAG, and the surrounding containerized software.",
-        aboutP3: "I emphasize architectures that can be documented, interfaces that expose rather than conceal complexity, and results that can be measured—including 93% weed-detection accuracy, a 90% improvement in LLM response accuracy, and an 80% reduction in client processing time. I seek roles in which I own features from initial investigation through production release.",
+        aboutP1: "I am an AI engineer building LLM applications and evals: RAG, real-time voice AI, and multimodal assistants. I use coding agents daily, including Cursor and Claude Code.",
+        aboutP2: "I finished an M.Eng. in Computer Science, with an AI minor, at Oregon State University in December 2026. From September 2025 to December 2026 I worked as an AI Engineer at E-Ranyx Co., Ltd.",
+        aboutP3: "My skills include LLMs, RAG, prompt engineering, LLM evals, speech AI, and computer vision with YOLO, CNN, and GAN, plus tools such as PyTorch, Gemini, OpenAI, Whisper, Next.js, React, Electron, Docker, Linux, and NVIDIA Jetson.",
         portraitAlt: "Portrait of Yi-Ho (Isaac) Chang",
         skillsAria: "Core technical competencies",
         skillsTitle: "Core competencies",
         skillsLang: "Languages",
         skillsFw: "AI / ML",
-        skillsTools: "Deployment",
-        skillsDomains: "Core domains",
+        skillsTools: "Tools",
+        skillsDomains: "Languages",
         projectsEyebrow: "Projects",
         projectsTitle: "Selected projects",
-        projectsLede: "The following case studies cover multimodal interaction, computer vision, and production software platforms. Each entry documents context, method, and results.",
+        projectsLede: "Projects listed on my résumé. LiveLens and Luma include public GitHub repositories.",
         readCase: "Read case study",
+        viewCode: "View code on GitHub",
         backProjects: "Back to projects",
         closeMedia: "Close preview",
         addMedia: "Add an image or video",
@@ -49,39 +51,39 @@ const I18N = {
         featuresTitle: "Key features",
         techUsed: "Tech stack",
         approachTitle: "Method",
-        p1Kicker: "Jun 2026 – Present",
-        p1Title: "Interactive AI Avatar",
-        p1Summary: "An end-to-end multimodal avatar system. Speech, text, and visual input are processed through a low-latency interface and API gateway, then ASR, NLP, and a multimodal LLM, and returned as synchronized speech and animation.",
-        p2Kicker: "May 2026 – Present",
-        p2Title: "LINE Official Account Manager",
-        p2Summary: "A self-hosted LINE Official Account management system that unifies inbound messaging, human handover, automated replies, knowledge retrieval, and draft generation. Messages are transmitted only after explicit confirmation.",
-        p3Kicker: "Jan 2026 – Mar 2026",
-        p3Title: "Precision Agriculture Weed Detection",
-        p3Summary: "An object-detection pipeline for identifying weeds in high-resolution drone imagery of perennial ryegrass and tall fescue, using YOLO26 and a controlled study of tiling and input resolution.",
+        p1Kicker: "Bilingual · English/Chinese",
+        p1Title: "LiveLens – Bilingual Voice and Vision AI Copilot",
+        p1Summary: "A bilingual English/Chinese copilot that turns speech and camera frames into plain-language explanations, using Whisper/Gemini speech-to-text and vision OCR.",
+        p2Kicker: "Desktop App",
+        p2Title: "Luma – AI Screen Translator",
+        p2Summary: "A desktop app that translates on-screen text in one hotkey via Gemini, with no OCR step.",
+        p3Kicker: "Jan 2024 – Dec 2024",
+        p3Title: "Chinese Handwriting Correction System",
+        p3Summary: "A CNN + conditional GAN (PatchGAN) system for instant handwriting feedback.",
         ctaResumePdf: "Download Resume (PDF)",
         eduEyebrow: "Education",
         eduTitle: "Education",
         eduLede: "Academic training relevant to the design and deployment of AI systems.",
-        edu1Meta: "MEng · Computer Science, AI minor",
-        edu1Dates: "Sep 2025 – Dec 2026 · Advanced AI, Computer Vision, Machine Learning",
+        edu1Meta: "M.Eng. in Computer Science; Minor in Artificial Intelligence",
+        edu1Dates: "Corvallis, OR · Sep 2025 – Dec 2026",
         edu2Name: "National Taichung University of Education",
-        edu2Meta: "BS · Dual major in Digital Content Technology & Computer Science",
-        edu2Dates: "Sep 2021 – Jun 2025",
+        edu2Meta: "Bachelor of Science; Double Major in Computer Science and Digital Content & Technology",
+        edu2Dates: "Taichung, Taiwan · Sep 2021 – Jun 2025",
         expEyebrow: "Experience",
         expTitle: "Professional experience",
-        expLede: "Professional appointments in applied AI, including industry positions, internships, and instructional work. A formatted résumé is available as a PDF.",
-        exp1Title: "AI Engineer · E-Ranyx",
-        exp1Meta: "Sep 2025 – Dec 2026",
-        exp1Body: "Responsible for technical direction of AI-driven software, including large language models and computer vision in client platforms. Delivered an enterprise integration that reduced processing time by 80% and cost by 50%.",
-        exp2Title: "AI Engineer · DHT Solution",
-        exp2Meta: "Part-time · Sep 2024 – Jul 2025",
-        exp2Body: "Designed and deployed machine learning systems. Evaluated LLM applications on a dataset of more than 10,000 examples and improved response accuracy by 90%.",
-        exp3Title: "AI Intern · Claireye Intelligence",
-        exp3Meta: "Jul 2024 – Aug 2024 · CNN, YOLO",
-        exp3Body: "Contributed to computer vision and LLM product development, including image recognition, collaboration with research and development on web and application interfaces, and frontend stability informed by user feedback.",
-        exp4Title: "AI Edge Course · ITRI",
-        exp4Meta: "Jul 2024 – Aug 2024 · NVIDIA Jetson",
-        exp4Body: "Designed and delivered edge-AI instruction for industry engineers, covering Linux, DeepStream SDK, Docker, and Azure IoT Edge on NVIDIA Jetson.",
+        expLede: "Where I have worked, from internships to teaching. The same history is on my résumé.",
+        exp1Title: "AI Engineer · E-Ranyx Co., Ltd.",
+        exp1Meta: "Taichung, Taiwan · Sep 2025 – Dec 2026",
+        exp1Body: "Built a customer-service AI assistant that handles routine client questions, cutting staff workload. Scoped AI solutions with client leadership, PMs, and engineers; led architecture and backend.",
+        exp2Title: "AI Engineer Intern · DHT Solution Co., Ltd.",
+        exp2Meta: "Taiwan · Sep 2024 – Jul 2025",
+        exp2Body: "Built document Q&A RAG with ChromaDB and GPT-4o to replace manual search. Built a real-time voice AI (STT, LLM, TTS) for hands-free question answering.",
+        exp3Title: "Course Developer and Instructor, Edge AI · ITRI",
+        exp3Meta: "Taiwan · Jul 2024 – Aug 2024",
+        exp3Body: "Designed and taught an edge AI course for engineers on NVIDIA Jetson (DeepStream, Docker).",
+        exp4Title: "AI Engineer Intern · Claireye Intelligence Co., Ltd.",
+        exp4Meta: "Taiwan · Jul 2024 – Aug 2024",
+        exp4Body: "Trained YOLO object detection models that powered the company's image recognition products.",
         certEyebrow: "Certificates",
         certTitle: "Course credentials",
         certLede: "Completed coursework in generative artificial intelligence and machine learning.",
@@ -92,9 +94,11 @@ const I18N = {
         contactTitle: "Contact",
         contactLede: "Please write with inquiries regarding positions, collaboration, or technical discussion. Correspondence is reviewed directly.",
         emailAria: "Email Yi-Ho (Isaac) Chang",
+        phoneAria: "Call Yi-Ho (Isaac) Chang",
         linkedinAria: "Yi-Ho (Isaac) Chang on LinkedIn",
         githubAria: "YHOneBox on GitHub",
         labelEmail: "Email",
+        labelPhone: "Phone",
         labelEmailField: "Email",
         labelName: "Name",
         labelMessage: "Message",
@@ -131,29 +135,31 @@ const I18N = {
         openMenu: "開啟選單",
         closeMenu: "關閉選單",
         heroEyebrow: "AI 工程師",
-        heroStatus: "機器學習 · LLM · 電腦視覺",
+        heroStatus: "LLM 應用 · Evals · RAG",
         heroName: "張翊禾 (Isaac)",
-        tagline: "我開發並部署可於實際環境運作的機器學習系統，涵蓋即時電腦視覺、大型語言模型，以及邊緣裝置上的容器化應用。",
-        valueProp: "Oregon State University 電腦科學碩士（AI 輔系），2026 年 12 月畢業。曾任 E-Ranyx AI 工程師，負責生產環境之 AI 架構，並主導模型自研究至部署之全程。",
+        tagline: "我打造 LLM 應用與 evals（RAG、即時語音 AI、多模態助手），日常使用 coding agents（Cursor、Claude Code）。",
+        valueProp: "Oregon State 電腦科學碩士（AI 輔系），2026 年 12 月畢業。",
+        heroPlace: "現居 Eugene, Oregon，可接受搬遷。",
         ctaProjects: "查看專案",
         ctaResume: "下載履歷",
         ctaContact: "與我聯絡",
         aboutEyebrow: "關於",
         aboutTitle: "專業簡介",
-        aboutP1: "我是 AI 工程師，並於 2026 年 12 月取得 Oregon State University 電腦科學碩士學位。研究與實務重點為機器學習、電腦視覺、大型語言模型，以及必須在實驗室之外運作的系統，包含遠端與邊緣部署。",
-        aboutP2: "2025 年 9 月至 2026 年 12 月於 E-Ranyx 擔任 AI 工程師，負責公司平台之 AI 實作，並主導自研究至上線之流程。專長位於模型與產品系統之交會：即時視覺（CNN、YOLO）、生成式與 LLM 管線（含 RAG），以及外圍之容器化軟體。",
-        aboutP3: "我重視可被文件化的架構、不隱匿複雜度的介面，以及可量化的成果——雜草偵測準確率 93%、LLM 回覆準確率提升 90%、客戶處理時間減少 80%。尋求能自前期評估至上線全程負責功能的職位。",
+        aboutP1: "我是 AI 工程師，打造 LLM 應用與 evals：RAG、即時語音 AI 與多模態助手。我日常使用 coding agents，包含 Cursor 與 Claude Code。",
+        aboutP2: "2026 年 12 月於 Oregon State University 完成電腦科學碩士，輔修 AI。2025 年 9 月至 2026 年 12 月於 E-Ranyx Co., Ltd. 擔任 AI 工程師。",
+        aboutP3: "技能包含 LLMs、RAG、prompt engineering、LLM evals、speech AI，以及 YOLO、CNN、GAN 電腦視覺，工具包含 PyTorch、Gemini、OpenAI、Whisper、Next.js、React、Electron、Docker、Linux 與 NVIDIA Jetson。",
         portraitAlt: "張翊禾 (Isaac) 的肖像",
         skillsAria: "核心技術能力",
         skillsTitle: "核心能力",
         skillsLang: "語言",
         skillsFw: "AI / ML",
-        skillsTools: "部署",
-        skillsDomains: "核心領域",
+        skillsTools: "工具",
+        skillsDomains: "語言",
         projectsEyebrow: "專案",
         projectsTitle: "精選專案",
-        projectsLede: "下列案例涵蓋多模態互動、電腦視覺與生產軟體平台。各篇說明問題脈絡、方法與結果。",
+        projectsLede: "履歷上的專案。LiveLens 與 Luma 附有公開 GitHub 儲存庫。",
         readCase: "閱讀案例",
+        viewCode: "在 GitHub 查看程式碼",
         backProjects: "回到專案",
         closeMedia: "關閉預覽",
         addMedia: "請添加影片或圖片",
@@ -163,39 +169,38 @@ const I18N = {
         featuresTitle: "主要功能",
         techUsed: "使用技術",
         approachTitle: "方法",
-        p1Kicker: "2026/6 – 至今",
-        p1Title: "Interactive AI Avatar",
-        p1Summary: "端到端多模態 avatar 系統。語音、文字與視覺輸入經低延遲介面與 API gateway，進入 ASR、NLP 與多模態 LLM，再以同步語音與動畫輸出。",
-        p2Kicker: "2026/5 – 至今",
-        p2Title: "LINE Official Account Manager",
-        p2Summary: "可自架之 LINE Official Account 管理系統，整合進線、人工接管、自動回覆、知識檢索與草稿產生。訊息僅在明確確認後送出。",
-        p3Kicker: "2026/1 – 2026/3",
-        p3Title: "Precision Agriculture Weed Detection",
-        p3Summary: "以 YOLO26 於 Perennial Rye 與 Tall Fescue 之高解析無人機影像進行雜草物件偵測，並以控制實驗比較拼貼與輸入解析度。",
+        p1Kicker: "雙語 · 英文／中文",
+        p1Title: "LiveLens – Bilingual Voice and Vision AI Copilot",
+        p1Summary: "英文／中文雙語 copilot：將語音與鏡頭畫面轉成白話說明。使用 Whisper／Gemini 語音轉文字，以及 vision OCR。",
+        p2Kicker: "桌面應用",
+        p2Title: "Luma – AI Screen Translator",
+        p2Summary: "桌面應用，以 Gemini 用一個快捷鍵翻譯畫面上的文字，不需 OCR 步驟。",
+        p3Kicker: "2024/1 – 2024/12",
+        p3Title: "Chinese Handwriting Correction System",
+        p3Summary: "以 CNN + conditional GAN（PatchGAN）提供即時書寫回饋的系統。",
         ctaResumePdf: "下載履歷（PDF）",
         eduEyebrow: "學歷",
         eduTitle: "教育背景",
         eduLede: "與 AI 系統設計及部署相關之學歷與課程。",
-        edu1Meta: "碩士 · 電腦科學，AI 輔系",
-        edu1Dates: "2025/9 – 2026/12 · Advanced AI、Computer Vision、Machine Learning",
+        edu1Meta: "電腦科學碩士；人工智慧輔系",
+        edu1Dates: "Corvallis, OR · 2025/9 – 2026/12",
         edu2Name: "國立臺中教育大學",
-        edu2Meta: "學士 · 數位內容科技與資訊工程雙主修",
-        edu2Dates: "2021/9 – 2025/6",
+        edu2Meta: "學士；資訊工程與數位內容科技雙主修",
+        edu2Dates: "臺中，臺灣 · 2021/9 – 2025/6",
         expEyebrow: "經歷",
         expTitle: "工作經歷",
-        expLede: "應用 AI 相關職務，包含產業職位、實習與教學。格式化履歷請下載 PDF。",
-        exp1Title: "AI 工程師 · E-Ranyx",
-        exp1Meta: "2025/9 – 2026/12",
-        exp1Body: "負責 AI 軟體技術方向，將大型語言模型與電腦視覺導入客戶平台。完成企業整合，處理時間減少 80%、成本減少 50%。",
-        exp2Title: "AI 工程師 · DHT Solution",
-        exp2Meta: "兼職 · 2024/9 – 2025/7",
-        exp2Body: "設計並部署機器學習系統。以超過 10,000 筆資料評估 LLM 應用，回覆準確率提升 90%。",
-        exp3Title: "AI 實習生 · Claireye Intelligence",
-        exp3Meta: "2024/7 – 2024/8 · CNN、YOLO",
-        exp3Body: "參與電腦視覺與 LLM 產品開發，包含影像辨識、與研發單位協作網頁與應用介面，並依使用者回饋提升前端穩定度。",
-        exp4Title: "AI Edge Course · ITRI",
-        exp4Meta: "2024/7 – 2024/8 · NVIDIA Jetson",
-        exp4Body: "為產業工程師規劃並講授邊緣 AI 課程，內容包含 Linux、DeepStream SDK、Docker 與 Azure IoT Edge 於 NVIDIA Jetson 平台。",
+        exp1Title: "AI 工程師 · E-Ranyx Co., Ltd.",
+        exp1Meta: "臺中，臺灣 · 2025/9 – 2026/12",
+        exp1Body: "建置處理例行客戶問題的客服 AI 助手，降低人力負擔。與客戶主管、PM 與工程師一起界定 AI 方案，並負責架構與後端。",
+        exp2Title: "AI 工程實習 · DHT Solution Co., Ltd.",
+        exp2Meta: "臺灣 · 2024/9 – 2025/7",
+        exp2Body: "以 ChromaDB 與 GPT-4o 建置文件問答 RAG，取代手動搜尋。建置即時語音 AI（STT、LLM、TTS），支援免手問答。",
+        exp3Title: "邊緣 AI 課程開發與講師 · ITRI",
+        exp3Meta: "臺灣 · 2024/7 – 2024/8",
+        exp3Body: "為工程師設計並講授 NVIDIA Jetson 邊緣 AI 課程（DeepStream、Docker）。",
+        exp4Title: "AI 工程實習 · Claireye Intelligence Co., Ltd.",
+        exp4Meta: "臺灣 · 2024/7 – 2024/8",
+        exp4Body: "訓練 YOLO 物件偵測模型，用於公司的影像辨識產品。",
         certEyebrow: "證照",
         certTitle: "證書",
         certLede: "生成式人工智慧與機器學習相關課程證書。",
@@ -206,9 +211,11 @@ const I18N = {
         contactTitle: "聯絡",
         contactLede: "如有職缺、合作或技術討論，歡迎來信。來件將直接審閱。",
         emailAria: "寄信給張翊禾 (Isaac)",
+        phoneAria: "致電張翊禾 (Isaac)",
         linkedinAria: "張翊禾 (Isaac) 的 LinkedIn",
         githubAria: "YHOneBox 的 GitHub",
         labelEmail: "電子郵件",
+        labelPhone: "電話",
         labelEmailField: "電子郵件",
         labelName: "姓名",
         labelMessage: "訊息",
@@ -230,136 +237,120 @@ const I18N = {
 };
 
 const PROJECTS = {
-    avatar: {
+    livelens: {
         kickerKey: "p1Kicker",
         titleKey: "p1Title",
-        cover: "files/projects/avatar/Realtime_ai_avatar.jpg",
-        media: [
-            { type: "image", src: "files/projects/avatar/Realtime_ai_avatar.jpg", alt: { en: "Interactive AI avatar UI", zh: "Interactive AI Avatar 介面" }, caption: { en: "Live camera, avatar, voice meter, and conversation in one UI", zh: "鏡頭、avatar、語音偵測與對話同屏" } },
-            { type: "image", src: "files/projects/avatar/visual.png", alt: { en: "Architecture and interaction flow diagram", zh: "架構與互動流程圖" }, caption: { en: "Speech, text, and vision through API, multimodal LLM, TTS, and avatar rendering", zh: "語音、文字與視覺經 API、multimodal LLM、TTS 到 avatar rendering" } }
-        ],
+        repo: "https://github.com/YHOneBox/LiveLens-AI-Copilot",
+        media: [],
         context: {
-            en: "This project implements a real-time interactive avatar that accepts speech, text, and visual input within a single interface and returns a low-latency spoken, animated response, rather than a delayed text-only chatbot.",
-            zh: "本專案實作即時 Interactive AI Avatar：於單一介面接收語音、文字與視覺輸入，並以低延遲之語音與動畫回覆，而非延遲的純文字 chatbot。"
+            en: "LiveLens is a bilingual English/Chinese copilot. It turns speech and camera frames into plain-language explanations.",
+            zh: "LiveLens 是英文／中文雙語 copilot。它將語音與鏡頭畫面轉成白話說明。"
         },
         role: {
-            en: "I designed the architecture and interaction flow: capture on kiosk, desktop, or mobile devices; a secure API gateway; a multimodal backend; and text-to-speech with avatar animation. Emphasis was placed on scalable API and user-interface deployment in order to preserve real-time performance under load.",
-            zh: "我負責架構與互動流程：於 kiosk、桌機或行動裝置擷取輸入；經 secure API gateway 進入多模態後端；再進行 TTS 與 avatar animation。重點在於可擴充之 API 與介面部署，以在負載下維持即時效能。"
+            en: "I built the copilot, added a Gemini → OpenAI → local fallback, and wrote 49 tests, including 24 golden-scene evals.",
+            zh: "我建置這個 copilot，加入 Gemini → OpenAI → 本機 fallback，並撰寫 49 項測試，其中 24 項為 golden-scene evals。"
         },
         approach: {
-            en: "Requests are captured and encoded in the user-interface layer, then routed through a secure API gateway. The backend performs automatic speech recognition, natural-language processing, multimodal LLM fusion of text, audio, and video, and conversation-context management. Formatted replies are delivered to text-to-speech and avatar rendering so that lip synchronization and gesture remain aligned with audio.",
-            zh: "請求於使用者介面層擷取並編碼，再經 secure API gateway 路由。後端執行 ASR、NLP、文字／音訊／影像之 multimodal LLM fusion，以及 conversation-context management。格式化回覆送至 TTS 與 avatar rendering，使 lip-sync 與 gesture 與音訊對齊。"
+            en: "Speech-to-text uses Whisper or Gemini, and camera frames use vision OCR. The fallback chain tries Gemini, then OpenAI, then a local fallback.",
+            zh: "語音轉文字使用 Whisper 或 Gemini，鏡頭畫面使用 vision OCR。Fallback 依序嘗試 Gemini、OpenAI，再退回本機。"
         },
         features: {
             en: [
-                "Speech, text, and live visual input",
-                "Low-latency capture on kiosk, desktop, and mobile",
-                "Secure API gateway with scalable API and interface deployment",
-                "Multimodal engine: ASR, NLP, LLM fusion, and conversation context",
-                "Text-to-speech with real-time lip synchronization and gesture"
+                "Bilingual English/Chinese explanations",
+                "Speech and camera frames as input",
+                "Whisper/Gemini speech-to-text and vision OCR",
+                "Gemini → OpenAI → local fallback",
+                "49 tests, including 24 golden-scene evals"
             ],
             zh: [
-                "語音、文字與即時視覺輸入",
-                "kiosk、桌機與行動裝置上之低延遲擷取",
-                "Secure API Gateway，支援可擴充之 API 與介面部署",
-                "Multimodal engine：ASR、NLP、LLM fusion 與 conversation context",
-                "TTS，並即時對齊 lip-sync 與 gesture"
+                "英文／中文雙語說明",
+                "以語音與鏡頭畫面作為輸入",
+                "Whisper／Gemini 語音轉文字與 vision OCR",
+                "Gemini → OpenAI → 本機 fallback",
+                "49 項測試，其中 24 項為 golden-scene evals"
             ]
         },
-        tech: ["ASR", "NLP", "Multimodal LLM", "TTS", "Secure API Gateway", "Avatar rendering"],
-        timeline: { start: { en: "Jun 2026", zh: "2026/6" }, end: { en: "Present", zh: "至今" }, duration: { en: "Ongoing", zh: "進行中" } },
+        tech: ["Whisper", "Gemini", "OpenAI"],
         impact: {
-            en: "The system closes a full interaction loop: a user may speak, type, or be observed by camera, and receives a voiced, animated reply. Low-latency delivery constrained the design of each layer.",
-            zh: "系統形成完整互動迴路：使用者可說話、輸入文字，或由鏡頭擷取畫面，並獲得具語音與動畫之回覆。各層設計均受低延遲需求約束。"
+            en: "The fallback keeps an answer available when a model fails, and the tests include golden-scene evals of the pipeline.",
+            zh: "模型失敗時 fallback 仍可回覆，測試也包含流程的 golden-scene evals。"
         }
     },
-    line: {
+    luma: {
         kickerKey: "p2Kicker",
         titleKey: "p2Title",
-        cover: "files/projects/line/line_system.jpg",
-        media: [
-            { type: "image", src: "files/projects/line/line_system.jpg", alt: { en: "LINE Official Account Manager chat desk", zh: "LINE Official Account Manager 聊天工作台" }, caption: { en: "Chat desk with AI knowledge, suggest, and search", zh: "聊天工作台：知識庫、AI Suggest 與 Search" } }
-        ],
+        repo: "https://github.com/YHOneBox/Luma-AI-translator",
+        media: [],
         context: {
-            en: "LINE is the primary messaging channel for many users. This project provides a private operations console that combines inbound messages, human replies, and automated assistance, with isolated accounts, no public registration, and no outbound draft until an operator confirms transmission.",
-            zh: "LINE 為多數使用者之主要通訊管道。本專案提供私有營運工作台，整合進線、人工回覆與自動化處理；帳號資料隔離、無公開註冊，且草稿須經操作者確認始得送出。"
+            en: "Luma is a desktop app that translates on-screen text in one hotkey via Gemini, with no OCR step.",
+            zh: "Luma 是桌面應用，以 Gemini 用一個快捷鍵翻譯畫面上的文字，不需 OCR 步驟。"
         },
         role: {
-            en: "I designed a self-hosted LINE Official Account console with isolated accounts. Each account is assigned a dedicated webhook, encrypted channel credentials, and imported language-model keys with explicit routing. Automatic reply, suggestion, and search are independent tasks, each with its own credentials, models, and fallbacks.",
-            zh: "我設計可自架、帳號隔離之 LINE Official Account 工作台。各帳號具備專屬 webhook、加密頻道憑證，以及可明確指定路由之語言模型金鑰。自動回覆、Suggest 與 Search 為獨立任務，金鑰、模型與備援可分別設定。"
+            en: "I built the desktop app, used JSON schemas and a 3-model fallback for reliable output, and shipped 7 workflows in 13 languages.",
+            zh: "我建置這個桌面應用，使用 JSON schemas 與 3-model fallback 維持輸出可靠，並完成 7 種流程、13 種語言。"
         },
         approach: {
-            en: "Inbound LINE events are signature-verified, persisted, and broadcast to the console. In automated mode, keyword rules are evaluated first; remaining text is debounced, retrieved against contact-scoped knowledge (lexical RAG over PDF, text, Markdown, and Word documents), and returned by push message. Human mode disables the language model. Suggestion drafts a reply; search answers from the transcript. Neither function transmits to LINE until send is confirmed.",
-            zh: "進線事件經簽章驗證後入庫，並推播至工作台。自動化模式下先比對關鍵字規則；其餘文字經合併等待，並以聯絡人範圍之知識庫（PDF、純文字、Markdown、Word 之 lexical RAG）產生回覆後推播。人工模式不呼叫語言模型。Suggest 功能產生草稿；Search 僅依據對話紀錄。兩者皆須確認傳送始送至 LINE。"
+            en: "The app uses JSON schemas and a 3-model fallback so output stays reliable.",
+            zh: "應用使用 JSON schemas 與 3-model fallback，讓輸出保持可靠。"
         },
         features: {
             en: [
-                "Separated administration and operations views so that accounts remain isolated",
-                "Per-conversation automated or human handling; closing the browser does not interrupt the webhook",
-                "Keyword rules for predetermined replies, with rate limits and debounce",
-                "Shared and per-contact knowledge documents for grounded generation",
-                "Suggestion and search tools; Gemini, OpenAI, Claude, or OpenAI-compatible endpoints with failover"
+                "Translate on-screen text in one hotkey",
+                "Gemini translation with no OCR step",
+                "JSON schemas for reliable output",
+                "3-model fallback",
+                "7 workflows",
+                "13 languages"
             ],
             zh: [
-                "管理與營運畫面分離，帳號資料互不可見",
-                "各對話可採自動化或人工處理；關閉瀏覽器不中斷 webhook",
-                "關鍵字規則處理既定回覆，並設頻率限制與 debounce",
-                "共用與單人知識文件，供有根據之生成",
-                "Suggest 與 Search 工具；支援 Gemini、OpenAI、Claude 或 OpenAI-compatible 端點，並可備援"
+                "用一個快捷鍵翻譯畫面上的文字",
+                "以 Gemini 翻譯，不需 OCR 步驟",
+                "以 JSON schemas 維持輸出可靠",
+                "3-model fallback",
+                "7 種流程",
+                "13 種語言"
             ]
         },
-        tech: ["LINE Messaging API", "Gemini", "OpenAI", "Claude", "RAG", "WebSocket desk", "SQLite"],
-        timeline: { start: { en: "May 2026", zh: "2026/5" }, end: { en: "Present", zh: "至今" }, duration: { en: "Ongoing", zh: "進行中" } },
+        tech: ["Gemini", "JSON schemas", "3-model fallback"],
         impact: {
-            en: "The console can receive, reply, transfer to a human operator, and run automated assistance in one place. Data remain on the host machine. API keys are imported and assigned in settings and are not silently replaced by a server environment default.",
-            zh: "工作台可於同一介面收訊、回覆、改由人工處理並執行自動化。資料留於架設主機。金鑰於設定中匯入並指派，不以伺服器環境變數暗中取代。"
+            en: "A translation stays reliable when a model fails, across 7 workflows and 13 languages.",
+            zh: "模型失敗時翻譯仍可靠，並涵蓋 7 種流程與 13 種語言。"
         }
     },
-    weed: {
+    handwriting: {
         kickerKey: "p3Kicker",
         titleKey: "p3Title",
-        cover: "files/projects/weed/image1.png",
-        media: [
-            { type: "image", src: "files/projects/weed/image1.png", alt: { en: "YOLO weed boxes on a drone tile", zh: "無人機拼貼上的 YOLO 雜草框" }, caption: { en: "Detected weeds on a drone tile", zh: "無人機拼貼上的雜草偵測" } },
-            { type: "image", src: "files/projects/weed/image2.png", alt: { en: "Second drone tile with weed detections", zh: "第二張拼貼的雜草偵測" }, caption: { en: "Same field, adjacent tile", zh: "同一田區的相鄰拼貼" } }
-        ],
+        media: [],
         context: {
-            en: "This work was completed as the AI-535 Deep Learning final project with Tz-Jie Dai and Yu-Yu Chiang, under the instruction of Fuxin Li. The objective was to detect weeds mixed into crop rows from drone RGB imagery, rather than from laboratory photographs. The dataset comprised 171 LabelMe-annotated frames of approximately 6,000 by 5,000–6,000 pixels from perennial ryegrass and tall fescue fields.",
-            zh: "本工作為 AI-535 Deep Learning 期末專案，與 Tz-Jie Dai、Yu-Yu Chiang 共同完成，指導教授為 Fuxin Li。目標為自無人機 RGB 影像中，於實際作物行列偵測雜草，而非實驗室拍攝影像。資料集為 171 張 LabelMe 標註畫面，解析度約 6,000 × 5,000–6,000 像素，取自 Perennial Rye 與 Tall Fescue 田區。"
+            en: "This system gives instant handwriting feedback.",
+            zh: "這個系統提供即時書寫回饋。"
         },
         role: {
-            en: "I developed the detection pipeline: converting polygons to YOLO bounding boxes, tiling large orthophotos so that a detector could be trained, and comparing training configurations. Bounding boxes that straddled tile boundaries were a principal failure mode; each box was therefore assigned to the tile containing its center.",
-            zh: "我負責偵測管線：將多邊形轉換為 YOLO 邊界框、將大型正射影像切分為可訓練之拼貼，並比較訓練設定。跨越拼貼邊界之框為主要失效模式，故各框僅歸入其中心所在之拼貼。"
+            en: "I built a CNN + conditional GAN (PatchGAN) system for instant handwriting feedback.",
+            zh: "我以 CNN + conditional GAN（PatchGAN）建置即時書寫回饋系統。"
         },
         approach: {
-            en: "YOLO26n was trained under GPU memory constraints (the s and m variants showed no material gain), comparing tiling with crop, tiling with center anchoring, and scale-and-pad, at 640, 1,280, and 2,560 pixels (5,120 exhausted video memory). Separate training on ryegrass versus fescue, compared with a merged set, produced little difference on the training split and a modest test gain for the unified model. Performance peaked at 1,280 pixels; 2,560 pixels failed because labels became too small relative to the frame.",
-            zh: "於 GPU 記憶體限制下訓練 YOLO26n（s 與 m 無明顯增益），比較 tiling with crop、tiling with center anchoring 與 scale-and-pad，以及 640、1,280、2,560 像素（5,120 顯存不足）。Perennial Rye 與 Tall Fescue 分開訓練相對於合併訓練，於訓練集差異不大，合併模型於測試集略優。1,280 像素表現最佳；2,560 像素失效，因標註相對整張影像過小。"
+            en: "The system uses a CNN and a conditional GAN with a PatchGAN discriminator.",
+            zh: "系統使用 CNN，以及帶有 PatchGAN discriminator 的 conditional GAN。"
         },
         features: {
             en: [
-                "171 drone images, two crop types, and a weed class derived from LabelMe polygons",
-                "Tiling with center anchoring to avoid fragmented boxes",
-                "Resolution comparison at 640, 1,280, and 2,560 pixels",
-                "Merged versus split-field training to assess generalization",
-                "Early stopping (patience 100, maximum 1,000 epochs)"
+                "CNN + conditional GAN (PatchGAN)",
+                "Instant handwriting feedback"
             ],
             zh: [
-                "171 張無人機影像、Perennial Rye 與 Tall Fescue、由 LabelMe 多邊形轉換之雜草類別",
-                "切塊並以中心錨定，避免 YOLO bounding box 被切碎",
-                "解析度比較：640、1,280、2,560 像素",
-                "合併與分田訓練以評估泛化",
-                "Early stopping（patience 100，最多 1,000 個 epoch）"
+                "CNN + conditional GAN（PatchGAN）",
+                "即時書寫回饋"
             ]
         },
-        tech: ["YOLO26", "Python", "LabelMe", "OpenCV", "Drone RGB"],
-        timeline: { start: { en: "Jan 2026", zh: "2026/1" }, end: { en: "Mar 2026", zh: "2026/3" }, duration: { en: "3 months", zh: "3個月" } },
+        tech: ["CNN", "Conditional GAN", "PatchGAN"],
+        timeline: { start: { en: "Jan 2024", zh: "2024/1" }, end: { en: "Dec 2024", zh: "2024/12" }, duration: { en: "12 months", zh: "12 個月" } },
         impact: {
-            en: "Tiling with center anchoring outperformed naive cropping by a small margin. Scale-and-pad appeared strong during training but overfit. No configuration dominated all metrics; tile size should match weed scale. The practical operating point was 1,280-pixel tiles with merged data. The strongest test loop reached 93% detection.",
-            zh: "切塊中心錨定略優於直接裁切。Scale-and-pad 於訓練階段表現較佳，但有過擬合。無單一設定全面勝出；拼貼尺寸應對應雜草尺度。實務操作點為 1,280 像素拼貼加合併資料。最佳測試迴圈達 93% 偵測率。"
+            en: "The system gives instant handwriting feedback.",
+            zh: "系統提供即時書寫回饋。"
         }
     }
 };
-
 let lang = document.documentElement.getAttribute("data-lang") === "zh" ? "zh" : "en";
 let openProjectId = null;
 const carouselTimers = new Set();
@@ -832,6 +823,7 @@ function projectPageHtml(id) {
             <aside class="project-detail-side">
                 ${timeRows ? `<section class="detail-card"><div class="timeline-summary">${timeRows}</div></section>` : ""}
                 ${tech ? `<section class="detail-card"><h3>${t("techUsed")}</h3><ul class="chip-list compact">${tech}</ul></section>` : ""}
+                ${data.repo ? `<section class="detail-card"><a class="text-link" href="${escapeHtml(data.repo)}" target="_blank" rel="noopener noreferrer">${t("viewCode")}</a></section>` : ""}
             </aside>
         </div>
     `;
@@ -864,12 +856,17 @@ function fillProjectPage(id) {
     document.getElementById("project-page-title").textContent = t(data.titleKey);
     const media = document.getElementById("project-page-media");
     stopCarousels(media);
-    const html = renderProjectMedia(data);
-    media.innerHTML = html;
-    media.hidden = false;
-    media.querySelectorAll("[data-carousel]").forEach((el) => {
-        startCarousel(el, el.querySelectorAll(".carousel-slide"));
-    });
+    const items = data.media || [];
+    if (!items.length) {
+        media.innerHTML = "";
+        media.hidden = true;
+    } else {
+        media.innerHTML = renderProjectMedia(data);
+        media.hidden = false;
+        media.querySelectorAll("[data-carousel]").forEach((el) => {
+            startCarousel(el, el.querySelectorAll(".carousel-slide"));
+        });
+    }
     document.getElementById("project-page-body").innerHTML = projectPageHtml(id);
     document.title = `${t(data.titleKey)} — ${t("heroName")}`;
 }
